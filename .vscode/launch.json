@@ -1,18 +1,19 @@
 {
     "version": "0.2.0",
     "configurations": [
+
         {
             "type": "java",
             "name": "MySketch",
             "request": "launch",
-            "mainClass": "edu.corvallis.processing.MySketch",
-            "projectName": "processing-starter"
+            "mainClass": "edu.corvallis.processing.MySketch"
+
         },
         {
             "type": "java",
-            "name": "Run Processing Sketch",
+            "name": "Run ProcessingSketch",
             "request": "launch",
-            "mainClass": "edu.corvallis.processing.Sketch"
+            "mainClass": "edu.corvallis.processing.ProcessingSketch"
         }
     ]
 }
